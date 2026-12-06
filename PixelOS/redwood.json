@@ -1,12 +1,18 @@
-{
-  "response": [
-    {
-      "datetime": 1796554533,
-      "filename": "PixelOS_redwood-17.0-20261206-1055.zip",
-      "id": "4f5120c9f725fe3231cef1ae520849a6c86a2b88841f63966e38da9bcd1587c6",
-      "size": 2810554686,
-      "url": "https://sourceforge.net/projects/poco-x5-pro-roms/files/PixelOS/PixelOS_redwood-17.0-20261206-1055.zip/download",
-      "version": "17"
-    }
-  ]
-}
+[
+  {
+    "datetime": 1796554533,
+    "files": [
+      {
+        "filename": "PixelOS_redwood-17.0-20261206-1055.zip",
+        "os_patch_level": "2026-11-01",
+        "os_sdk_level": 37,
+        "sha256": "4f5120c9f725fe3231cef1ae520849a6c86a2b88841f63966e38da9bcd1587c6",
+        "size": 2810554686,
+        "url": "https://sourceforge.net/projects/poco-x5-pro-roms/files/PixelOS/PixelOS_redwood-17.0-20261206-1055.zip/download",
+        "ota_property_files": "payload_metadata.bin:4370:192755,payload.bin:4370:2810547105,payload_properties.txt:2810551533:156,apex_info.pb:2146:1448,care_map.pb:3641:682,metadata:69:687,metadata.pb:824:1274                        "
+      }
+    ],
+    "type": "ci",
+    "version": "17.0"
+  }
+]
