@@ -1,17 +1,18 @@
 [
   {
-    "datetime": 1794301516,
+    "datetime": 1797775245,
     "files": [
       {
-        "filename": "lineage-24.0-20261110-UNOFFICIAL-redwood.zip",
-        "os_patch_level": "2026-11-01",
+        "filename": "lineage-24.0-20261220-UNOFFICIAL-redwood.zip",
+        "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "sha256": "86c339503846e5fdf272a2496c93497748d9545112dbd89da945ae7efd2b299b",
-        "size": 1676994230,
-        "url": "https://github.com/thepriyanshujangid/aosp_releases/releases/download/LineageOS/lineage-24.0-20261110-UNOFFICIAL-redwood.zip"
+        "sha256": "e6c702b453e6993c6186b6e333125c58ba39d44235ebc92eba3c2314e25149a8",
+        "size": 1647657543,
+        "url": "https://github.com/thepriyanshujangid/aosp_releases/releases/download/LineageOS/lineage-24.0-20261220-UNOFFICIAL-redwood.zip"
       }
     ],
     "type": "UNOFFICIAL",
     "version": "24.0"
   }
 ]
+
